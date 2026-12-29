@@ -266,3 +266,10 @@ dt{font-size:10px}
  .portraits span{font-size:13px}
  .portrait{border-radius:8px}
 }
+
+.team-handle{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:14px;font-weight:700;letter-spacing:-.015em}
+.team-handle .ig{color:#b5214c;width:18px;height:18px}
+.team-handle:hover,.team-handle:focus-visible{color:#a01c43;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:420px){.team-handle{font-size:13px;gap:4px}}
+
+@media(max-width:359px){.team-handle .ig{display:none}.team-handle{font-size:12px}}
