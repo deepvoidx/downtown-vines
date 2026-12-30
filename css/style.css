@@ -68,10 +68,8 @@ h2{font-size:clamp(48px,5.4vw,79px);line-height:1.06;margin:14px 0 0 -.025em}
 .link{width:fit-content}
 .link:hover,.snapshot a:hover,.note a:hover,.email a:hover,#copyBrief:hover{text-decoration:underline;text-underline-offset:4px}
 .reels{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,30px)}
-.poster{isolation:isolate;position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:14px;background:#dedad0}
-.poster img{position:absolute;width:304%;height:auto;left:-.65%;top:50%;transform:translateY(-50%);transition:scale .4s;transform-origin:16.66% top}
-.p1 img{left:-102%;transform-origin:50% top}
-.p2 img{left:-203.35%;transform-origin:83.33% top}
+.poster{isolation:isolate;position:relative;aspect-ratio:9/16;overflow:hidden;border-radius:14px;background:#dedad0}
+.poster img{display:block;width:100%;height:100%;object-fit:cover;transition:scale .4s}
 .playbtn{position:absolute;display:grid;place-items:center;bottom:20px;left:20px;border-radius:50%;width:54px;height:54px;background:var(--paper);color:var(--ink);box-shadow:0 2px 12px #0002}
 .reel:hover img{scale:1.045}
 .reel:hover .playbtn{background:var(--mint)}
@@ -198,7 +196,6 @@ h2{font-size:clamp(39px,10.5vw,57px);margin-top:10px}
 .block{padding-block:48px}
 .reels{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:5.5vw;margin-inline:-5.5vw;padding:0 5.5vw 16px;scrollbar-width:thin;scrollbar-color:#c0bbb1 transparent}
 .reel{flex:none;width:min(72vw,305px);scroll-snap-align:start}
-.poster{aspect-ratio:4/5}
 .playbtn{width:46px;height:46px;left:15px;bottom:15px}
 .caption{margin-top:14px}
 .caption h3{font-size:20px}
